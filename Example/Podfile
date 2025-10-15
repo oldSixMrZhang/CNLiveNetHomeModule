@@ -1,0 +1,19 @@
+use_frameworks!
+
+source 'https://github.com/CocoaPods/Specs.git'
+source 'http://bj.gitlab.cnlive.com/ios-team/CNLiveRepos.git'
+
+platform :ios, '9.0'
+
+target 'CNLiveNetHomeModule_Example' do
+  pod 'CNLiveNetHomeModule', :path => '../'
+
+  pod 'CNLiveBeeHive'
+  pod 'CNLiveServices'
+  pod 'CNLiveBusinessBaseModule'
+  
+  target 'CNLiveNetHomeModule_Tests' do
+    inherit! :search_paths
+
+  end
+end
